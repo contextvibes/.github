@@ -1,69 +1,27 @@
 # Main image prompt (Nano Banana Pro)
 
-For the banner at the top of `profile/README.md`. Save the result as
-`profile/assets/hero.png`. The README's alt text describes the main prompt's
-picture; adjust it if a variant is used.
+The prompt that made `profile/assets/hero.png`, the banner at the top of
+`profile/README.md`: the diffract review cycle.
 
-The picture reworks the page's earlier graphic, a feedback-cycle diagram of
-five pastel ellipses joined by arrows, as a banner without labels.
-
-Settings: aspect ratio **21:9**, resolution **2K**, one image, no reference image.
-
-## Main prompt
+Settings: aspect ratio **16:9**, resolution **2K**.
 
 ```text
-A wide banner illustration of a feedback cycle, drawn as a clean abstract diagram.
+A clean, refined diagram illustration of a review cycle, on a flat deep charcoal background (#0d1117). 16:9 landscape, 2K. Vector-style, front-on, no perspective, soft inner glow in each node, hairline light-grey arrows (#9aa4af) with small crisp arrowheads, faint fine grain. Calm, precise, technical, like a well-designed engineering handbook. Not 3D, not photographic, no people, no logos, no icons, no emoji.
 
-Subject: five rounded ellipse nodes joined into one continuous loop by thin
-arrows, so the eye travels around the cycle and back to where it started. Each
-node is a softly glowing translucent shape in its own colour: pale sky blue,
-sage green, warm butter yellow, soft coral pink, and light neutral grey. One
-node, the coral one, sits apart on the left and feeds back into the others with
-three fine arrows that fan out from a single point. Inside the nodes there is
-nothing: no icons, no symbols, no writing.
+Five rounded pill-shaped nodes, each a muted pastel fill with a thin slightly darker outline of the same hue. Text inside in a clean sans-serif (like Inter or Roboto), dark charcoal (#1f2328), title bold, subtitle regular and smaller. Render the text EXACTLY as written, nothing else:
 
-Composition: 21:9 landscape. The loop sits across the middle of the frame with
-generous empty margin on every side, the single coral node at the left third
-and the four others arranged in a loose ring toward the right. Flat, front-on
-view, no perspective tilt. Keep the outer 10% of the frame free of anything
-important so the image can be cropped.
+1. Left, vertically centred — coral pink (#f8cecc): "The Artifact" / "Code, docs, designs, processes"
+2. Top centre — pale sky blue (#d1e9fc): "PLAN" / "Run the cheap checks, set the governors"
+3. Right, vertically centred — sage green (#d4e1cf): "DO" / "Ten lenses, evidence for every claim"
+4. Bottom centre — butter yellow (#fff9c4): "CHECK" / "Vet each finding, apart from finding it"
+5. Centre — light grey (#e0e0e0): "LEARN" / "Fix, verify, retro"
 
-Style: refined vector-style illustration with a little depth: soft inner glow
-in each node, hairline strokes in light grey, small crisp arrowheads, a faint
-fine grain over the whole image. Calm, precise, technical, like a diagram from
-a well-designed engineering handbook. Not 3D, not photographic, not cartoonish.
+Arrows, each with a short label in small light-grey text (#c9d1d9) beside the line:
+- From node 1 curving up to node 2: "Under review"
+- From node 2 curving down-right to node 3: "Agreed scope"
+- From node 3 curving down-left to node 4: "Findings"
+- From node 4 straight up to node 5: "Fix outcomes"
+- From node 5 straight up to node 2: "Cycle again"
 
-Palette: background deep charcoal, near #0d1117, flat and even so it sits well
-on both dark and light pages. Node fills are muted pastels at low saturation:
-#d1e9fc blue, #d4e1cf green, #fff9c4 yellow, #f8cecc coral, #e0e0e0 grey.
-Lines and arrowheads #9aa4af. No other colours, no gradients across the
-background, no neon.
-
-Text: render no text at all. No letters, numbers, labels, captions, logos,
-watermarks or signatures anywhere in the image.
-
-Also exclude: people, faces, hands, robots, brains, circuit boards, puzzle
-pieces, screens, code, company marks.
-```
-
-## Variant A: light background
-
-```text
-Same picture as the main prompt, on a light page instead of a dark one:
-background warm off-white #f6f8fa, node fills the same five pastels at slightly
-higher saturation with a thin #444444 outline, arrows and arrowheads #444444.
-No glow; flat fills with a very soft drop shadow under each node. 21:9, 2K,
-no text of any kind.
-```
-
-## Variant B: the loop as light
-
-```text
-The same five-node feedback loop as the main prompt, but drawn with light
-instead of lines: a single thin white beam enters from the left edge, passes
-through the coral node, and splits into three coloured beams that travel to
-the blue, green and yellow nodes, then rejoin through the grey node and curve
-back to the start. Nodes are translucent glass lenses seen front-on. Deep
-charcoal background near #0d1117, same muted pastel palette, fine grain,
-21:9, 2K. No text, no people, no logos.
+Generous margin on every side; no text outside the nodes and arrow labels; no title, caption, watermark or signature.
 ```

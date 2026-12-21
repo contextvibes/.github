@@ -2,7 +2,7 @@
 
 **Open-source work on building software with AI agents, and on keeping the result honest.**
 
-![Five softly coloured nodes joined in a loop by thin arrows on a dark background: a feedback cycle](assets/hero.png)
+![Diagram of the diffract review cycle: The Artifact (code, docs, designs, processes) enters PLAN (run the cheap checks, set the governors), which leads to DO (ten lenses, evidence for every claim), then CHECK (vet each finding, apart from finding it), then LEARN (fix, verify, retro), and back to PLAN.](assets/hero.png)
 
 AI agents now write, review and ship code alongside people. contextvibes is where we publish the protocols and tools we build for that way of working. Everything here is open source, and each project says plainly what has been measured and what has not.
 
