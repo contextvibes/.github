@@ -1,65 +1,35 @@
-> ⚠️ **Note on AI-Assisted Content:** The documentation, code, and guidance across the Context Vibes initiative may be generated or significantly assisted by AI. This content is curated by our conceptual **THEA Collective**, but we urge you to exercise critical judgment, validate information, and be aware that AI-generated content can sometimes be incomplete or incorrect. Your feedback is invaluable.
+# contextvibes
 
-# Welcome to the ContextVibes Initiative
+**Open-source work on building software with AI agents, and on keeping the result honest.**
 
-**Assembling the puzzle of modern, AI-augmented development.**
+![Five softly coloured nodes joined in a loop by thin arrows on a dark background: a feedback cycle](assets/hero.png)
 
-The ContextVibes Initiative is an open-source project focused on solving a complex puzzle: How do we create an environment where developers are empowered by AI, not overwhelmed by it?
+AI agents now write, review and ship code alongside people. contextvibes is where we publish the protocols and tools we build for that way of working. Everything here is open source, and each project says plainly what has been measured and what has not.
 
-Our approach is to build this puzzle collaboratively, driven by the **THEA Collective**—our conceptual team of AI personas—and our community. We focus on the synergy between **Guidance Systems (THEA)**, **Intelligent Tooling (ContextVibes CLI)**, and **Modern Development Templates**.
+## Featured: diffract
 
-## Our Philosophy: The Puzzle Analogy
+**[diffract](https://github.com/contextvibes/diffract)** is a review protocol for human-AI collaboration.
 
-We see our initiative as a large, intricate jigsaw puzzle. This analogy guides how we work and why the project is constantly evolving.
+An AI reviewer reasons and makes judgment calls, so it can be lazy, biased or wrong, just like a human one. Diffract gives both the same structure: ten lenses to look through, evidence for every claim, and finding kept separate from vetting. It started in code review and applies to anything that can be reviewed: code, documentation, architecture, API designs, processes.
 
-*   **The Image on the Box (The Vision):** A future where developers and AI collaborate seamlessly.
-*   **The Puzzle Pieces (Our Work):** Every file in every repository is a single piece we are fitting into the larger picture.
-*   **The Unfinished Picture (Our Opportunity):** This puzzle will never be "finished." It will only become more complete as the community and core team contribute new pieces, making the picture clearer and more powerful over time.
+- **Use it with any LLM.** Paste [`PROMPT.md`](https://github.com/contextvibes/diffract/blob/main/PROMPT.md) into a chat, or point a coding agent at it. It also works as a checklist for a human-only review.
+- **Check a review from outside.** Scripts in the repo verify a review's shape and that every quoted piece of evidence appears verbatim in the artifact.
+- **It publishes its own failures.** The goal is that the same artifact and the same lenses yield the same defects whoever reviews. That is not yet demonstrated, and the [README](https://github.com/contextvibes/diffract#readme) says so.
 
-This iterative process ensures our guidance, tools, and templates evolve to meet real-world needs.
+## Also here
 
-![THEA Continuous Improvement Cycle](
-https://raw.githubusercontent.com/contextvibes/THEA/refs/heads/main/thea/foundations/assets/images/thea-continuous-improvement-cycle.svg)
+| Repository | What it is |
+|---|---|
+| [cli](https://github.com/contextvibes/cli) | A Go command-line tool that wraps everyday Git, infrastructure-as-code, quality and test tasks in one consistent interface, and generates context files for AI assistants. |
+| [agy-sandbox](https://github.com/contextvibes/agy-sandbox) | An isolation sandbox for Apple Silicon Macs: macOS and NixOS guest VMs on the native virtualization framework, or separate workspaces on the host. |
+| [devcontainer-features](https://github.com/contextvibes/devcontainer-features) | Reusable Dev Container Features: Nix, Node.js, the Google Cloud CLI, Pulumi and the Dataform CLI. |
+| [sync-free-busy](https://github.com/contextvibes/sync-free-busy) | A Google Apps Script project that syncs availability across several Google Calendars to prevent double-booking. |
+| [THEA](https://github.com/contextvibes/THEA) | Prompts, schemas, heuristics and playbooks for working with AI development assistants. |
 
-## The Main Parts of the Puzzle
+## Get in touch
 
-Our initiative has three major components, each in its own repository but designed to connect perfectly.
+Open an issue on the repository it concerns. Questions, bug reports and ideas are all welcome there. To contribute to diffract, start with its [contributing guide](https://github.com/contextvibes/diffract/blob/main/CONTRIBUTING.md).
 
-### 1. THEA: The Guidance System (The "Sky" in the Puzzle)
-THEA provides the background and context for everything else. It is the foundational knowledge, best practices, and structured guidance curated by the **THEA Collective**.
-*   Principles for effective AI collaboration.
-*   Reusable prompts, heuristics, and schemas.
-*   Playbooks for common development and AI interaction tasks.
+---
 
-*   **Explore the guidance and contribute to THEA:** [https://github.com/contextvibes/THEA](https://github.com/contextvibes/THEA)
-
-### 2. ContextVibes CLI: Intelligent Tooling (The "Machinery")
-The CLI is the engine that does the work. It's the set of powerful, functional pieces that automates tasks and brings THEA's guidance to life in the developer's terminal.
-*   Structured terminal output.
-*   AI context generation.
-*   Project-specific configurability.
-
-*   **Install the CLI and contribute to its development:** [**Visit the Context Vibes CLI Repository**](https://github.com/contextvibes/cli)
-
-### 3. Firebase Studio Templates: Practical Application (The "Buildings")
-The templates are the concrete structures you can see and use immediately. They are pre-built sections of the puzzle that use the "sky" (THEA) for their design and the "machinery" (CLI) for their operation.
-*   Embed THEA guidance (e.g., via `.idx/airules.md`).
-*   Integrate with the ContextVibes CLI for enhanced workflows.
-*   Provide a quick start for various project types (Go, Terraform, Dataform, etc.).
-
-*   **Explore our templates and the guidance for building them in the THEA repo:**
-*   [https://github.com/contextvibes/firebase-studio-apps-script](https://github.com/contextvibes/firebase-studio-apps-script)
-*   [https://github.com/contextvibes/go-cloud-run-api-template](https://github.com/contextvibes/firebase-studio-go)
-
-  
-## Become a Puzzler (Join the Collective Effort)
-
-This initiative thrives on community participation. Whether you want to contribute code to the CLI, refine a playbook in THEA, or propose a new template, your contributions help complete the picture.
-
-*   **ContextVibes CLI:** Contribute via its [**Contributing Guidelines**](https://github.com/contextvibes/cli/blob/main/CONTRIBUTING.md) and [**Issues Page**](https://github.com/contextvibes/cli/issues).
-*   **THEA Guidance System:** Contribute via its [**Contributing Guidelines**](https://github.com/contextvibes/THEA/blob/main/.github/CONTRIBUTING.MD).
-*   **Join the Discussion:** [https://github.com/orgs/contextvibes/discussions](https://github.com/orgs/contextvibes/discussions)
-
-## Licensing
-
-Projects within the ContextVibes Initiative are typically released under the [MIT License](https://opensource.org/licenses/MIT).
+Much of the work here is written with AI agents and reviewed by a person. Check it against your own needs before you rely on it. Licences are per repository, mostly MIT.
