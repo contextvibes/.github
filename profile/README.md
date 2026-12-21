@@ -4,7 +4,7 @@
 
 ![Diagram of the diffract review cycle: The Artifact (code, docs, designs, processes) enters PLAN (run the cheap checks, set the governors), which leads to DO (ten lenses, evidence for every claim), then CHECK (vet each finding, apart from finding it), then LEARN (fix, verify, retro), and back to PLAN.](assets/hero.png)
 
-AI agents now write, review and ship code alongside people. contextvibes is where we publish the protocols and tools we build for that way of working. Everything here is open source, and each project says plainly what has been measured and what has not.
+AI agents now write, review and ship code alongside people. contextvibes is where we publish the protocols and tools we build for that way of working. Everything here is open source, and each project says plainly what has been measured and what has not. You will also find code from live workshops here.
 
 ## Featured: diffract
 
@@ -20,7 +20,7 @@ An AI reviewer reasons and makes judgment calls, so it can be lazy, biased or wr
 
 | Repository | What it is |
 |---|---|
-| [belgrade-rush](https://github.com/contextvibes/belgrade-rush) | A live audience game for a cloud workshop: every attendee deploys a small Cloud Run service that drives one taxi on a map of Belgrade, a Go referee scores the deliveries, and a big screen shows every taxi on Google Maps. |
+| [belgrade-rush](https://github.com/contextvibes/belgrade-rush) | The taxi game from the cloud workshop in Belgrade, for everyone who was there: play it again on your laptop, see how it works, or build a better taxi. Each taxi is driven by a small web service, such as the one you deployed to Cloud Run. |
 | [cli](https://github.com/contextvibes/cli) | A Go command-line tool that wraps everyday Git, infrastructure-as-code, quality and test tasks in one consistent interface, and generates context files for AI assistants. |
 | [agy-sandbox](https://github.com/contextvibes/agy-sandbox) | An isolation sandbox for Apple Silicon Macs: macOS and NixOS guest VMs on the native virtualization framework, or separate workspaces on the host. |
 | [devcontainer-features](https://github.com/contextvibes/devcontainer-features) | Reusable Dev Container Features: Nix, Node.js, the Google Cloud CLI, Pulumi and the Dataform CLI. |
