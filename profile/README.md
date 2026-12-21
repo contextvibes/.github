@@ -20,6 +20,7 @@ An AI reviewer reasons and makes judgment calls, so it can be lazy, biased or wr
 
 | Repository | What it is |
 |---|---|
+| [belgrade-rush](https://github.com/contextvibes/belgrade-rush) | A live audience game for a cloud workshop: every attendee deploys a small Cloud Run service that drives one taxi on a map of Belgrade, a Go referee scores the deliveries, and a big screen shows every taxi on Google Maps. |
 | [cli](https://github.com/contextvibes/cli) | A Go command-line tool that wraps everyday Git, infrastructure-as-code, quality and test tasks in one consistent interface, and generates context files for AI assistants. |
 | [agy-sandbox](https://github.com/contextvibes/agy-sandbox) | An isolation sandbox for Apple Silicon Macs: macOS and NixOS guest VMs on the native virtualization framework, or separate workspaces on the host. |
 | [devcontainer-features](https://github.com/contextvibes/devcontainer-features) | Reusable Dev Container Features: Nix, Node.js, the Google Cloud CLI, Pulumi and the Dataform CLI. |
